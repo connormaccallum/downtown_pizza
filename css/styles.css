@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 16px;
+    background: white;
+}
+
+.site-header,
+.site-footer {
+    max-width: 1100px;
+    margin: 0 auto 16px auto;
+    text-align: center;
+}
+
+.layout {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+}
+
+@media (max-width: 600px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+fieldset {
+    border: 1px solid lightgray;
+    padding: 12px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+}
+
+legend {
+    font-weight: 700;
+    padding: 0 6px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 10px 12px;
+    align-items: center;
+}
+
+.form-grid>label {
+    text-align: right;
+    font-weight: 600;
+}
+
+.field-label {
+    text-align: right;
+    font-weight: 600;
+}
+
+.options-row {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.options-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+}
+
+.options-row label,
+.options-wrap label {
+    font-weight: 500;
+}
+
+.button-row {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 8px;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+}
+
+input,
+select,
+textarea {
+    padding: 8px;
+    border: 2px solid lightgray;
+    border-radius: 6px;
+}
+
+input:focus:invalid,
+select:focus:invalid,
+input:user-invalid,
+select:user-invalid {
+    border-color: red;
+}
+
+input:focus:valid,
+select:focus:valid,
+input:user-valid,
+select:user-valid {
+    border-color: green;
+}
+
+
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.summary-table caption {
+    text-align: left;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.summary-table th,
+.summary-table td {
+    border: 1px solid gray;
+    padding: 10px;
+    vertical-align: top;
+}
+
+.summary-table tbody tr:nth-child(even) {
+    background: lightgray;
+}
+
+.summary-table tbody tr:hover {
+    background: lightblue;
+}
+
+.total-row td {
+    font-weight: 800;
+}

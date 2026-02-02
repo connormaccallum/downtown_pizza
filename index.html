@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downtown Pizzeria</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Downtown Pizzeria</h1>
+    </header>
+
+    <main class="layout">
+        <form action="#" method="post" class="order-form">
+
+            <fieldset>
+                <legend>Customer Information</legend>
+
+                <div class="form-grid">
+                    <label for="customer-name">Name:</label>
+                    <input id="customer-name" name="customer-name" type="text" required minlength="2" />
+
+                    <label for="customer-address">Address:</label>
+                    <input id="customer-address" name="customer-address" type="text" required />
+
+                    <label for="customer-phone">Phone Number:</label>
+                    <input id="customer-phone" name="customer-phone" type="tel" required
+                        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" />
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>The Order</legend>
+
+                <div class="form-grid">
+                    <span class="field-label">Crust:</span>
+                    <div class="options-row" role="group" aria-label="Crust">
+                        <input id="thin" type="radio" name="crust" value="thin" required>
+                        <label for="thin">Thin</label>
+
+                        <input id="classic" type="radio" name="crust" value="classic">
+                        <label for="classic">Classic</label>
+
+                        <input id="crust-deep" type="radio" name="crust" value="deep-dish">
+                        <label for="crust-deep">Deep Dish</label>
+                    </div>
+
+                    <span class="field-label top-label">Toppings:</span>
+                    <div class="options-wrap" role="group" aria-label="Toppings">
+                        <input id="pepperoni" type="checkbox" name="toppings" value="pepperoni">
+                        <label for="pepperoni">Pepperoni</label>
+
+                        <input id="mushrooms" type="checkbox" name="toppings" value="mushrooms">
+                        <label for="mushrooms">Mushrooms</label>
+
+                        <input id="olives" type="checkbox" name="toppings" value="olives">
+                        <label for="olives">Olives</label>
+
+                        <input id="green-peppers" type="checkbox" name="toppings" value="green-peppers">
+                        <label for="green-peppers">Green Peppers</label>
+
+                        <input id="onions" type="checkbox" name="toppings" value="onions">
+                        <label for="onions">Onions</label>
+
+                        <input id="jalapenos" type="checkbox" name="toppings" value="jalapenos">
+                        <label for="jalapenos">Jalapenos</label>
+
+                        <input id="extra-cheese" type="checkbox" name="toppings" value="extra-cheese">
+                        <label for="extra-cheese">Extra Cheese</label>
+                    </div>
+
+                    <label for="quantity">Quantity:</label>
+                    <input id="quantity" type="number" name="quantity" min="1" max="10" required />
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Delivery and Payment</legend>
+
+                <div class="form-grid">
+                    <label for="instructions">Delivery instructions:</label>
+                    <textarea id="instructions" name="instructions" rows="3"></textarea>
+
+                    <label for="date-time">Preferred delivery date and time:</label>
+                    <input id="date-time" name="date-time" type="datetime-local" required />
+
+                    <label for="payment-method">Payment method:</label>
+                    <select id="payment-method" name="payment-method" required>
+                        <option value="">Select a payment method</option>
+                        <option value="cash">Cash</option>
+                        <option value="card">Card</option>
+                        <option value="debit">Debit</option>
+                    </select>
+
+                    <div class="button-row">
+                        <button type="submit">Submit Order</button>
+                        <button type="reset">Reset</button>
+                    </div>
+                </div>
+            </fieldset>
+
+        </form>
+
+        <aside class="summary">
+            <h2>Order Summary</h2>
+
+            <table class="summary-table">
+                <caption>Example order summary (static)</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Item</th>
+                        <th scope="col">Details</th>
+                        <th scope="col">Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Base pizza</td>
+                        <td>Large (12"), Thin crust</td>
+                        <td>$16.99</td>
+                    </tr>
+                    <tr>
+                        <td>Toppings</td>
+                        <td>Mushrooms, Olives, Extra cheese</td>
+                        <td>$4.50</td>
+                    </tr>
+                    <tr>
+                        <td>Delivery fee</td>
+                        <td>Standard delivery</td>
+                        <td>$3.99</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Total</td>
+                        <td></td>
+                        <td>$25.48</td>
+                    </tr>
+                </tbody>
+            </table>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <p>CMPT315 Lab 3</p>
+    </footer>
+
+</body>
+
+</html>
